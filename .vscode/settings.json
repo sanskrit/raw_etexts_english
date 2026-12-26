@@ -1,0 +1,18 @@
+{
+    "files.exclude": {
+        "hindutvam/hindutva.github.io": true,
+        "hindutvam/hindutva.github.io/**": true,
+        "mixed/vvasuki": true,
+        "mixed/vvasuki/**": true
+    },
+    "files.watcherExclude": {
+        "**/hindutvam/hindutva.github.io/**": true,
+        "**/mixed/vvasuki/**": true
+    },
+    "search.exclude": {
+        "hindutvam/hindutva.github.io": true,
+        "hindutvam/hindutva.github.io/**": true,
+        "mixed/vvasuki": true,
+        "mixed/vvasuki/**": true
+    }
+}
